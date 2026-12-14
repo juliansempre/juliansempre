@@ -26,7 +26,7 @@ Here are some ideas to get you started:
     <img src="https://readme-typing-svg.demolab.com/?lines=Desenvolvedor%20Full%20Stack;Sempre%20aprendendo%20novas%20coisas&font=Fira%20Code&center=true&width=440&height=45&color=#00FF00&vCenter=true&pause=1000&size=22" /></a>
 </p>
 
-Bem vindo ao meu perfil! Sou um desenvolvedor Full Stack, apaixonado por tecnologia e desafios. desenvolvo aplicações desktop Java e Desensenvolvimento Web com HTML, CSS, Typescript, Javascript, React, Angular, Node js, Java Springboot entre outros.
+Bem vindo ao meu perfil! Sou um desenvolvedor Full Stack, apaixonado por tecnologia e desafios. desenvolvo aplicações desktop Java, C++,  Desensenvolvimento Web com HTML, CSS, Typescript, Javascript, React, Angular, Node js, Java Springboot entre outros.
 
  <summary><h2>🛠️ Ferramentas que utilizo </h2></summary>
 <hr size="2" width="100%" align="center" noshade>
@@ -38,7 +38,7 @@ Bem vindo ao meu perfil! Sou um desenvolvedor Full Stack, apaixonado por tecnolo
       <a href="#"><img height="20px" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black"></a>
       <a href="#"><img height="20px" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"></a>
       <a href="#"><img height="20px" alt="JAVA" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"></img></a>
-
+<a href="#"><img height="20px" alt="C++" src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white"></img></a>
   </P>
 
   <h3>🧰 Frameworks, interpletadores e bibliotecas</h3>
